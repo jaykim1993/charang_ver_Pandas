@@ -1,0 +1,104 @@
+
+.carDetailPage {
+    margin-top: 65px;
+    padding: 60px 0;
+    background-color: #eceef2;
+    display: flex;
+    justify-content: center;
+}
+
+
+.carDetailPage .carDetail_container {
+    width: 950px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    margin-bottom: 100px;
+}
+
+
+.carDetailPage .carDetail_container .carDetail_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #222;
+}
+
+.carDetailPage .carDetail_container .carDetail_header .carDetail_title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #333;
+}
+
+
+.carDetailPage .carDetail_container .carDetail_header .carDetail_btnBox {
+    display: flex;
+    gap: 10px;
+}
+
+
+.carDetailPage .carDetail_container .carDetail_header .carDetail_btnBox .carDetail_listBtn {
+    padding: 10px 20px;
+    background-color: #222; 
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    color: #fbfbfb;
+    cursor: pointer;
+}
+
+.carDetailPage .carDetail_container .carDetail_header .carDetail_btnBox .carDetail_listBtn:hover {
+    background-color: #414141;
+}
+
+
+.carDetailPage .carDetail_container .carDetail_table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+.carDetailPage .carDetail_container .carDetail_table .carDetail_table_body .carDetail_tr {
+    /* border-bottom: 1px solid #f0f0f0; */
+    border-bottom: 1px solid #d8d8d8;
+}
+
+.carDetailPage .carDetail_container .carDetail_table .carDetail_table_body .carDetail_tr:last-child {
+    border-bottom: none;
+}
+
+
+.carDetailPage .carDetail_container .carDetail_table .carDetail_table_body .carDetail_tr .carDetail_td {
+    width: 25%;
+    padding: 18px 25px;
+    background-color: #fbfbfc;
+    color: #555;
+    font-weight: 700;
+    font-size: 15px;
+    border-right: 1px solid #d8d8d8;
+}
+
+
+.carDetailPage .carDetail_container .carDetail_table .carDetail_table_body .carDetail_tr .carDetail_data .carDetial_img1{
+    width: 60px;
+}
+
+.carDetailPage .carDetail_container .carDetail_table .carDetail_table_body .carDetail_tr .carDetail_data,.carDetail_data2 {
+    width: 25%;
+    padding: 18px 25px;
+    color: #333;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: left; 
+}
+.carDetailPage .carDetail_data2:hover{
+   cursor: pointer;
+   text-decoration: underline;
+}
+
+.carDetailPage .carDetail_container .carDetail_table .carDetail_table_body .carDetail_tr .carDetail_data .carDetial_img{
+    width: 100px;
+}
